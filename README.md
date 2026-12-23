@@ -15,10 +15,10 @@
 
 ## 关于我
 
-- 🛠️ 关注 **Android 系统、设备完整性诊断、KeyMint / KeyBox**
-- 🐧 喜欢研究 **Linux 内核与 KernelSU / SUSFS 生态**
+- 🛠️ 关注 **Android 系统、设备完整性诊断、手机固件漏洞、底层固件逆向**
+- 🐧 喜欢研究 **Linux 内核与 KernelSU / 设备固件逆向
 - 🦀 使用 **Rust**，也在 **Kotlin / Android** 项目中持续实践
-- 📍 日本神奈川
+
 
 ## 精选项目
 
