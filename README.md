@@ -1,6 +1,6 @@
 <div align="center">
 
-# XiaoYu · 小宇 👋
+# XiaoYu👋
 
 ### Android · Linux Kernel · Rust · Kotlin
 
